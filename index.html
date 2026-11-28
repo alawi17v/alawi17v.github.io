@@ -1,63 +1,97 @@
+<?xml version="1.0" encoding="UTF-8" ?>
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Browse and download Minecraft Java Edition data packs and resource packs by alawi17v.">
-  <title>Pack Shelf | Minecraft Java Edition</title>
-  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./pack-catalog/style.css">
-  <script src="./pack-catalog/catalog.js" defer></script>
-</head>
-<body>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a href="./" class="brand"><span class="mark" aria-hidden="true">▦</span> Pack Shelf</a>
-      <a class="top-link" href="#install">Installation <span aria-hidden="true">↗</span></a>
-    </div>
-  </header>
-  <main>
-    <section class="hero">
-      <div class="wrap">
-        <p class="eyebrow">Minecraft Java Edition</p>
-        <h1>Make it your world.</h1>
-        <p>Download data packs that change how you play and resource packs that change how Minecraft looks and sounds.</p>
-      </div>
-    </section>
-    <section class="wrap catalog" aria-labelledby="catalog-title">
-      <div class="catalog-heading">
-        <h2 id="catalog-title">Explore packs</h2>
-        <label for="search">Search packs
-          <input id="search" type="search" placeholder="e.g. Wavy Leaves">
-        </label>
-      </div>
-      <fieldset>
-        <legend class="sr-only">Filter by pack type</legend>
-        <label><input type="radio" name="kind" value="all" checked><span>All packs <small id="all-count"></small></span></label>
-        <label><input type="radio" name="kind" value="datapacks"><span>Data packs <small id="datapacks-count"></small></span></label>
-        <label><input type="radio" name="kind" value="resourcepacks"><span>Resource packs <small id="resourcepacks-count"></small></span></label>
-      </fieldset>
-      <p id="status" role="status">Loading packs…</p>
-      <div id="packs" class="grid"></div>
-      <noscript>Enable JavaScript to browse and download packs.</noscript>
-    </section>
-    <section id="install" class="wrap install" aria-labelledby="install-title">
-      <h2 id="install-title">Install a pack</h2>
-      <div class="steps">
-        <div><h3>Data packs</h3><p>Put the ZIP in your world’s <code>datapacks</code> folder. Reopen the world or run <code>/reload</code> with operator permissions.</p></div>
-        <div><h3>Resource packs</h3><p>Go to Options → Resource Packs → Open Pack Folder. Put the ZIP there and enable the pack in Minecraft.</p></div>
-      </div>
-    </section>
-  </main>
-  <footer class="wrap">
-    <p>Pack Shelf by alawi17v</p>
-    <nav aria-label="Other projects">
-      <a href="/magic8ball-widget/">magic8ball-widget</a>
-      <a href="/webNBT/">webNBT</a>
-      <a href="/ems_simulator/">EMS simulator</a>
-      <a href="/4/">4</a>
-      <a href="/5/">5</a>
-    </nav>
-  </footer>
-</body>
+<html
+  xmlns="http://www.w3.org/1999/xhtml"
+  xml:lang="en"
+  lang="en"
+>
+  <head>
+    <title></title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="./favicon.svg"
+    />
+    <style type="text/css">
+      /*<![CDATA[*/
+
+      * {
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family:
+          "Helvetica Neue", "Helvetica",
+          "Myriad Pro", "Arial",
+          sans-serif;
+        font-size: 12px;
+        font-weight: 300;
+        color: #333;
+        padding: 20px;
+        line-height: 1.5em;
+      }
+
+      h1,
+      h2 {
+        margin-bottom: 10px;
+      }
+
+      h2 {
+        margin-top: 10px;
+      }
+
+      a {
+        display: inline-block;
+        width: 120px;
+        font-weight: bold;
+        text-decoration: none;
+        color: #00cc55;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      ul {
+        list-style: none;
+      }
+
+      /*]]>*/
+    </style>
+    <script type="text/javascript">
+      //<![CDATA[
+      window.addEventListener(
+        "load",
+        function () {},
+      );
+      //]]>
+    </script>
+  </head>
+  <body>
+    <h1>Welcome</h1>
+    No content yet.
+
+    <h2>Projects</h2>
+    <ul>
+      <li>
+        <a href="/magic8ball-widget/"
+          >magic8ball-widget</a
+        >
+        (magic 8 ball widget)
+      </li>
+      <li>
+        <a href="/webNBT/">webNBT</a>
+        (NBT editor)
+      </li>
+      <li>
+        <a href="/ems_simulator/"
+          >ems-simulator</a
+        >
+        (ems-simulator)
+      </li>
+      <li><a href="/pack-catalog/">4</a> (Pack Shelf)</li>
+      <li><a href="/5/">5</a> (5)</li>
+    </ul>
+  </body>
 </html>

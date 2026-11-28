@@ -1,4 +1,4 @@
-const base = "./pack-catalog/";
+const base = "./";
 const search = document.querySelector("#search");
 const filters = document.querySelector("fieldset");
 const results = document.querySelector("#packs");
