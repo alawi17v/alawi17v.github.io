@@ -3,61 +3,297 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Browse and download Minecraft Java Edition data packs and resource packs by alawi17v.">
-  <title>Pack Shelf | Minecraft Java Edition</title>
-  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./style.css">
-  <script src="./catalog.js" defer></script>
+  <meta name="description" content="Download data packs and resource packs for Minecraft Java Edition.">
+  <title>Pack Shelf</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/pack-catalog/style.css">
+  <script src="/pack-catalog/catalog.js" defer></script>
 </head>
 <body>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a href="./" class="brand"><span class="mark" aria-hidden="true">▦</span> Pack Shelf</a>
-      <a class="top-link" href="#install">Installation <span aria-hidden="true">↗</span></a>
-    </div>
-  </header>
   <main>
-    <section class="hero">
-      <div class="wrap">
-        <p class="eyebrow">Minecraft Java Edition</p>
-        <h1>Make it your world.</h1>
-        <p>Download data packs that change how you play and resource packs that change how Minecraft looks and sounds.</p>
-      </div>
+    <h1>Pack Shelf</h1>
+    <p>Data packs and resource packs for Minecraft Java Edition.</p>
+    <p><a href="/">Projects home</a></p>
+
+    <div id="filters" hidden>
+      <label>Search packs <input id="search" type="search"></label>
+      <label>Pack type
+        <select id="kind">
+          <option value="">All packs</option>
+          <option value="datapacks">Data packs</option>
+          <option value="resourcepacks">Resource packs</option>
+        </select>
+      </label>
+    </div>
+    <p id="no-results" role="status" hidden>No packs match your search.</p>
+
+    <!-- BEGIN GENERATED PACKS -->
+    <section data-kind="datapacks" aria-labelledby="datapacks">
+      <h2 id="datapacks">Data packs</h2>
+      <ul>
+        <li class="pack">
+          <img src="/pack-catalog/files/datapacks/blood-moon/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/datapacks/blood-moon/blood-moon.zip" download>Blood Moon</a>
+            <p>Blood moon</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/datapacks/cursed-respawn-anchor/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/datapacks/cursed-respawn-anchor/cursed-respawn-anchor.zip" download>Cursed Respawn Anchor</a>
+            <p>You are cursed to respawn forever in the Nether, until you break the Cursed Respawn Anchor</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/datapacks/faster-happy-ghasts/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/datapacks/faster-happy-ghasts/faster-happy-ghasts.zip" download>Faster Happy Ghasts</a>
+            <p>Faster happy ghasts. Configurable.</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/datapacks/hardcore/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/datapacks/hardcore/hardcore.zip" download>Hardcore+</a>
+            <p>Hardcore, but harder</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/datapacks/husks-drop-sand/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/datapacks/husks-drop-sand/husks-drop-sand.zip" download>Husks Drop Sand</a>
+            <p>Husks drop 0-2 sand upon death</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/datapacks/invisible-item-frames/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/datapacks/invisible-item-frames/invisible-item-frames.zip" download>Invisible Item Frames</a>
+            <p>Craftable invisible item frames</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/datapacks/item-frame-quill/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/datapacks/item-frame-quill/item-frame-quill.zip" download>Item Frame Quill</a>
+            <p>Adds the frame quill, used to make item frames transparent</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/datapacks/looting-on-shears/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/datapacks/looting-on-shears/looting-on-shears.zip" download>Looting On Shears</a>
+            <p>Looting enchantment works on shears</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/datapacks/mini-blocks/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/datapacks/mini-blocks/mini-blocks.zip" download>Mini Blocks</a>
+            <p>Adds over 550 mini blocks</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/datapacks/no-enderman-grief/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/datapacks/no-enderman-grief/no-enderman-grief.zip" download>No Enderman Grief</a>
+            <p>Endermen will no longer pick up blocks</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/datapacks/restocking-vaults/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/datapacks/restocking-vaults/restocking-vaults.zip" download>Restocking Vaults</a>
+            <p>Restocks trial chamber vaults after a configurable cooldown</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/datapacks/reworked-keep-inventory/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/datapacks/reworked-keep-inventory/reworked-keep-inventory.zip" download>Reworked Keep Inventory</a>
+            <p>Spawns an allay that preserves items upon death</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/datapacks/rotating-wrench/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/datapacks/rotating-wrench/rotating-wrench.zip" download>Rotating Wrench</a>
+            <p>Adds a utility wrench for rotating terracotta and redstone components</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/datapacks/silence-mobs/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/datapacks/silence-mobs/silence-mobs.zip" download>Silence Mobs</a>
+            <p>Silence mobs by using a name tag; &#x27;Silence me&#x27;, &#x27;silence me&#x27;, &#x27;silence_me&#x27;</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/datapacks/storm-channeling/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/datapacks/storm-channeling/storm-channeling.zip" download>Storm Channeling</a>
+            <p>Start a storm by throwing a Channeling trident upward from the top of the world</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/datapacks/tool-trims/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/datapacks/tool-trims/tool-trims.zip" download>Tool Trims</a>
+            <p>Extends armor trims to tools and weapons</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/datapacks/vein-miner/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/datapacks/vein-miner/vein-miner.zip" download>Vein Miner</a>
+            <p>Mine a single ore block to mine the whole vein</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/datapacks/wandering-trader-announcements/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/datapacks/wandering-trader-announcements/wandering-trader-announcements.zip" download>Wandering Trader Announcements</a>
+            <p>Notifies nearby players when a wandering trader arrives</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/datapacks/warden-bossbar/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/datapacks/warden-bossbar/warden-bossbar.zip" download>Warden Bossbar</a>
+            <p>Displays a boss bar for the Warden</p></div>
+        </li>
+      </ul>
     </section>
-    <section class="wrap catalog" aria-labelledby="catalog-title">
-      <div class="catalog-heading">
-        <h2 id="catalog-title">Explore packs</h2>
-        <label for="search">Search packs
-          <input id="search" type="search" placeholder="e.g. Wavy Leaves">
-        </label>
-      </div>
-      <fieldset>
-        <legend class="sr-only">Filter by pack type</legend>
-        <label><input type="radio" name="kind" value="all" checked><span>All packs <small id="all-count"></small></span></label>
-        <label><input type="radio" name="kind" value="datapacks"><span>Data packs <small id="datapacks-count"></small></span></label>
-        <label><input type="radio" name="kind" value="resourcepacks"><span>Resource packs <small id="resourcepacks-count"></small></span></label>
-      </fieldset>
-      <p id="status" role="status">Loading packs…</p>
-      <div id="packs" class="grid"></div>
-      <noscript>Enable JavaScript to browse and download packs.</noscript>
+    <section data-kind="resourcepacks" aria-labelledby="resourcepacks">
+      <h2 id="resourcepacks">Resource packs</h2>
+      <ul>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/3d-items/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/3d-items/3d-items.zip" download>3D Items</a>
+            <p>3D ladders, rails, and stonecutters</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/accurate-scaffolding/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/accurate-scaffolding/accurate-scaffolding.zip" download>Accurate Scaffolding</a>
+            <p>Recolors Scaffolding to use Bamboo and String colors</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/bedrock-piston-arms/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/bedrock-piston-arms/bedrock-piston-arms.zip" download>Bedrock Piston Arms</a>
+            <p>Parity fix for piston arms</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/bushy-leaves/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/bushy-leaves/bushy-leaves.zip" download>Bushy Leaves</a>
+            <p>Remodels leaves to be bushier</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/clearer-wither-hearts/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/clearer-wither-hearts/clearer-wither-hearts.zip" download>Clearer Wither Hearts</a>
+            <p>Clearer wither hearts</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/cursed-respawn-anchor/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/cursed-respawn-anchor/cursed-respawn-anchor.zip" download>Cursed Respawn Anchor</a>
+            <p>Adds a texture for the cursed respawn anchor</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/darker-dark-oak-leaves/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/darker-dark-oak-leaves/darker-dark-oak-leaves.zip" download>Darker Dark Oak Leaves</a>
+            <p>Makes Dark Oak Leaves darker than Oak Leaves</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/desaturated-dark-oak/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/desaturated-dark-oak/desaturated-dark-oak.zip" download>Desaturated Dark Oak</a>
+            <p>Desaturates the color of Dark Oak wood</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/distinct-leader-zombies/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/distinct-leader-zombies/distinct-leader-zombies.zip" download>Distinct Leader Zombies</a>
+            <p>Makes leader zombies have visual distinction</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/fancy-sunflowers/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/fancy-sunflowers/fancy-sunflowers.zip" download>Fancy Sunflowers</a>
+            <p>Retextures the heads of Sunflowers to bloom more</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/full-grass-sides/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/full-grass-sides/full-grass-sides.zip" download>Full Grass Sides</a>
+            <p>Completely covers the sides of Grass Blocks</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/full-snowy-grass-sides/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/full-snowy-grass-sides/full-snowy-grass-sides.zip" download>Full Snowy Grass Sides</a>
+            <p>Completely covers the sides of Snowy Grass</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/fullbright/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/fullbright/fullbright.zip" download>Fullbright</a>
+            <p>Fullbright</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/golden-savanna/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/golden-savanna/golden-savanna.zip" download>Golden Savanna</a>
+            <p>Recolors savanna biomes to have golden grass</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/hunger-bar-melon/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/hunger-bar-melon/hunger-bar-melon.zip" download>Hunger Bar Melon</a>
+            <p>Hunger bar retexture</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/hunger-bar-salmon/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/hunger-bar-salmon/hunger-bar-salmon.zip" download>Hunger Bar Salmon</a>
+            <p>Hunger bar retexture</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/item-frame-quill/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/item-frame-quill/item-frame-quill.zip" download>Item Frame Quill</a>
+            <p>Adds a texture for the item frame quill</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/more-zombie-variants/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/more-zombie-variants/more-zombie-variants.zip" download>More Zombie Variants</a>
+            <p>More zombie variants (Requires EMF)</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/moss-carpet-overhang/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/moss-carpet-overhang/moss-carpet-overhang.zip" download>Moss Carpet Overhang</a>
+            <p>Adds an overhang under Moss &amp; Pale Moss Carpets</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/plain-wolf-armor/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/plain-wolf-armor/plain-wolf-armor.zip" download>Plain Wolf Armor</a>
+            <p>Dyeing Wolf Armor covers the whole armor</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/quieter-happy-ghasts/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/quieter-happy-ghasts/quieter-happy-ghasts.zip" download>Quieter Happy Ghasts</a>
+            <p>Decreases Happy Ghast sounds by 95%</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/rotating-wrench/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/rotating-wrench/rotating-wrench.zip" download>Rotating Wrench</a>
+            <p>Adds a texture for the rotating wrench</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/shorter-short-grass/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/shorter-short-grass/shorter-short-grass.zip" download>Shorter Short Grass</a>
+            <p>Makes Short Grass slightly shorter</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/softer-wool/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/softer-wool/softer-wool.zip" download>Softer Wool</a>
+            <p>Lowers the contrast and smoothens all wool blocks</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/splash-bottle-o-enchanting/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/splash-bottle-o-enchanting/splash-bottle-o-enchanting.zip" download>Splash Bottle o&#x27; Enchanting</a>
+            <p>Bottle o&#x27; Enchanting consistency fix</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/suspicious-sand-gravel/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/suspicious-sand-gravel/suspicious-sand-gravel.zip" download>Suspicious Sand &amp; Gravel</a>
+            <p>Places a border around Suspicious Sand &amp; Gravel</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/tool-trims/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/tool-trims/tool-trims.zip" download>Tool Trims</a>
+            <p>Adds trim textures for tools and weapons</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/unique-axolotl-buckets/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/unique-axolotl-buckets/unique-axolotl-buckets.zip" download>Unique Axolotl Buckets</a>
+            <p>Unique axolotl buckets for each variant</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/unobtrusive-scaffolding/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/unobtrusive-scaffolding/unobtrusive-scaffolding.zip" download>Unobtrusive Scaffolding</a>
+            <p>Creates a hole in the top of scaffolding</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/variated-villagers/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/variated-villagers/variated-villagers.zip" download>Variated Villagers</a>
+            <p>Adds varying skin tones to Villagers depending on their biome</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/visual-sapling-growth/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/visual-sapling-growth/visual-sapling-growth.zip" download>Visual Sapling Growth</a>
+            <p>Visualizes sapling growth stages</p></div>
+        </li>
+        <li class="pack">
+          <img src="/pack-catalog/files/resourcepacks/wavy-leaves/pack.png" alt="" width="24" height="24" loading="lazy">
+          <div><a href="/pack-catalog/files/resourcepacks/wavy-leaves/wavy-leaves.zip" download>Wavy Leaves</a>
+            <p>Makes Leaves wave in the wind</p></div>
+        </li>
+      </ul>
     </section>
-    <section id="install" class="wrap install" aria-labelledby="install-title">
-      <h2 id="install-title">Install a pack</h2>
-      <div class="steps">
-        <div><h3>Data packs</h3><p>Put the ZIP in your world’s <code>datapacks</code> folder. Reopen the world or run <code>/reload</code> with operator permissions.</p></div>
-        <div><h3>Resource packs</h3><p>Go to Options → Resource Packs → Open Pack Folder. Put the ZIP there and enable the pack in Minecraft.</p></div>
-      </div>
-    </section>
+    <!-- END GENERATED PACKS -->
   </main>
-  <footer class="wrap">
-    <p>Pack Shelf by alawi17v</p>
-    <nav aria-label="Other projects">
-      <a href="/magic8ball-widget/">magic8ball-widget</a>
-      <a href="/webNBT/">webNBT</a>
-      <a href="/ems_simulator/">EMS simulator</a>
-      <a href="/">Projects home</a>
-      <a href="/5/">5</a>
-    </nav>
-  </footer>
 </body>
 </html>
