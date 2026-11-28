@@ -1,0 +1,410 @@
+[
+  {
+    "name": "Blood Moon",
+    "kind": "datapacks",
+    "description": "Blood moon",
+    "icon": "files/datapacks/blood-moon/pack.png",
+    "archive": "files/datapacks/blood-moon/blood-moon.zip",
+    "bytes": 22563
+  },
+  {
+    "name": "Cursed Respawn Anchor",
+    "kind": "datapacks",
+    "description": "You are cursed to respawn forever in the Nether, until you break the Cursed Respawn Anchor",
+    "icon": "files/datapacks/cursed-respawn-anchor/pack.png",
+    "archive": "files/datapacks/cursed-respawn-anchor/cursed-respawn-anchor.zip",
+    "bytes": 67298
+  },
+  {
+    "name": "Faster Happy Ghasts",
+    "kind": "datapacks",
+    "description": "Faster happy ghasts. Configurable.",
+    "icon": "files/datapacks/faster-happy-ghasts/pack.png",
+    "archive": "files/datapacks/faster-happy-ghasts/faster-happy-ghasts.zip",
+    "bytes": 9855
+  },
+  {
+    "name": "Hardcore+",
+    "kind": "datapacks",
+    "description": "Hardcore, but harder",
+    "icon": "files/datapacks/hardcore/pack.png",
+    "archive": "files/datapacks/hardcore/hardcore.zip",
+    "bytes": 41844
+  },
+  {
+    "name": "Husks Drop Sand",
+    "kind": "datapacks",
+    "description": "Husks drop 0-2 sand upon death",
+    "icon": "files/datapacks/husks-drop-sand/pack.png",
+    "archive": "files/datapacks/husks-drop-sand/husks-drop-sand.zip",
+    "bytes": 2617
+  },
+  {
+    "name": "Invisible Item Frames",
+    "kind": "datapacks",
+    "description": "Craftable invisible item frames",
+    "icon": "files/datapacks/invisible-item-frames/pack.png",
+    "archive": "files/datapacks/invisible-item-frames/invisible-item-frames.zip",
+    "bytes": 5384
+  },
+  {
+    "name": "Item Frame Quill",
+    "kind": "datapacks",
+    "description": "Adds the frame quill, used to make item frames transparent",
+    "icon": "files/datapacks/item-frame-quill/pack.png",
+    "archive": "files/datapacks/item-frame-quill/item-frame-quill.zip",
+    "bytes": 11849
+  },
+  {
+    "name": "Looting On Shears",
+    "kind": "datapacks",
+    "description": "Looting enchantment works on shears",
+    "icon": "files/datapacks/looting-on-shears/pack.png",
+    "archive": "files/datapacks/looting-on-shears/looting-on-shears.zip",
+    "bytes": 17002
+  },
+  {
+    "name": "Mini Blocks",
+    "kind": "datapacks",
+    "description": "Adds over 550 mini blocks",
+    "icon": "files/datapacks/mini-blocks/pack.png",
+    "archive": "files/datapacks/mini-blocks/mini-blocks.zip",
+    "bytes": 783932
+  },
+  {
+    "name": "No Enderman Grief",
+    "kind": "datapacks",
+    "description": "Endermen will no longer pick up blocks",
+    "icon": "files/datapacks/no-enderman-grief/pack.png",
+    "archive": "files/datapacks/no-enderman-grief/no-enderman-grief.zip",
+    "bytes": 787
+  },
+  {
+    "name": "Restocking Vaults",
+    "kind": "datapacks",
+    "description": "Restocks trial chamber vaults after a configurable cooldown",
+    "icon": "files/datapacks/restocking-vaults/pack.png",
+    "archive": "files/datapacks/restocking-vaults/restocking-vaults.zip",
+    "bytes": 6377
+  },
+  {
+    "name": "Reworked Keep Inventory",
+    "kind": "datapacks",
+    "description": "Spawns an allay that preserves items upon death",
+    "icon": "files/datapacks/reworked-keep-inventory/pack.png",
+    "archive": "files/datapacks/reworked-keep-inventory/reworked-keep-inventory.zip",
+    "bytes": 18562
+  },
+  {
+    "name": "Rotating Wrench",
+    "kind": "datapacks",
+    "description": "Adds a utility wrench for rotating terracotta and redstone components",
+    "icon": "files/datapacks/rotating-wrench/pack.png",
+    "archive": "files/datapacks/rotating-wrench/rotating-wrench.zip",
+    "bytes": 7307
+  },
+  {
+    "name": "Silence Mobs",
+    "kind": "datapacks",
+    "description": "Silence mobs by using a name tag; 'Silence me', 'silence me', 'silence_me'",
+    "icon": "files/datapacks/silence-mobs/pack.png",
+    "archive": "files/datapacks/silence-mobs/silence-mobs.zip",
+    "bytes": 4030
+  },
+  {
+    "name": "Storm Channeling",
+    "kind": "datapacks",
+    "description": "Start a storm by throwing a Channeling trident upward from the top of the world",
+    "icon": "files/datapacks/storm-channeling/pack.png",
+    "archive": "files/datapacks/storm-channeling/storm-channeling.zip",
+    "bytes": 5114
+  },
+  {
+    "name": "Tool Trims",
+    "kind": "datapacks",
+    "description": "Extends armor trims to tools and weapons",
+    "icon": "files/datapacks/tool-trims/pack.png",
+    "archive": "files/datapacks/tool-trims/tool-trims.zip",
+    "bytes": 6287
+  },
+  {
+    "name": "Vein Miner",
+    "kind": "datapacks",
+    "description": "Mine a single ore block to mine the whole vein",
+    "icon": "files/datapacks/vein-miner/pack.png",
+    "archive": "files/datapacks/vein-miner/vein-miner.zip",
+    "bytes": 22701
+  },
+  {
+    "name": "Wandering Trader Announcements",
+    "kind": "datapacks",
+    "description": "Notifies nearby players when a wandering trader arrives",
+    "icon": "files/datapacks/wandering-trader-announcements/pack.png",
+    "archive": "files/datapacks/wandering-trader-announcements/wandering-trader-announcements.zip",
+    "bytes": 1952
+  },
+  {
+    "name": "Warden Bossbar",
+    "kind": "datapacks",
+    "description": "Displays a boss bar for the Warden",
+    "icon": "files/datapacks/warden-bossbar/pack.png",
+    "archive": "files/datapacks/warden-bossbar/warden-bossbar.zip",
+    "bytes": 4571
+  },
+  {
+    "name": "3D Items",
+    "kind": "resourcepacks",
+    "description": "3D ladders, rails, and stonecutters",
+    "icon": "files/resourcepacks/3d-items/pack.png",
+    "archive": "files/resourcepacks/3d-items/3d-items.zip",
+    "bytes": 49684
+  },
+  {
+    "name": "Accurate Scaffolding",
+    "kind": "resourcepacks",
+    "description": "Recolors Scaffolding to use Bamboo and String colors",
+    "icon": "files/resourcepacks/accurate-scaffolding/pack.png",
+    "archive": "files/resourcepacks/accurate-scaffolding/accurate-scaffolding.zip",
+    "bytes": 42448
+  },
+  {
+    "name": "Bedrock Piston Arms",
+    "kind": "resourcepacks",
+    "description": "Parity fix for piston arms",
+    "icon": "files/resourcepacks/bedrock-piston-arms/pack.png",
+    "archive": "files/resourcepacks/bedrock-piston-arms/bedrock-piston-arms.zip",
+    "bytes": 34745
+  },
+  {
+    "name": "Bushy Leaves",
+    "kind": "resourcepacks",
+    "description": "Remodels leaves to be bushier",
+    "icon": "files/resourcepacks/bushy-leaves/pack.png",
+    "archive": "files/resourcepacks/bushy-leaves/bushy-leaves.zip",
+    "bytes": 211601
+  },
+  {
+    "name": "Clearer Wither Hearts",
+    "kind": "resourcepacks",
+    "description": "Clearer wither hearts",
+    "icon": "files/resourcepacks/clearer-wither-hearts/pack.png",
+    "archive": "files/resourcepacks/clearer-wither-hearts/clearer-wither-hearts.zip",
+    "bytes": 5170
+  },
+  {
+    "name": "Cursed Respawn Anchor",
+    "kind": "resourcepacks",
+    "description": "Adds a texture for the cursed respawn anchor",
+    "icon": "files/resourcepacks/cursed-respawn-anchor/pack.png",
+    "archive": "files/resourcepacks/cursed-respawn-anchor/cursed-respawn-anchor.zip",
+    "bytes": 74289
+  },
+  {
+    "name": "Darker Dark Oak Leaves",
+    "kind": "resourcepacks",
+    "description": "Makes Dark Oak Leaves darker than Oak Leaves",
+    "icon": "files/resourcepacks/darker-dark-oak-leaves/pack.png",
+    "archive": "files/resourcepacks/darker-dark-oak-leaves/darker-dark-oak-leaves.zip",
+    "bytes": 52658
+  },
+  {
+    "name": "Desaturated Dark Oak",
+    "kind": "resourcepacks",
+    "description": "Desaturates the color of Dark Oak wood",
+    "icon": "files/resourcepacks/desaturated-dark-oak/pack.png",
+    "archive": "files/resourcepacks/desaturated-dark-oak/desaturated-dark-oak.zip",
+    "bytes": 74875
+  },
+  {
+    "name": "Distinct Leader Zombies",
+    "kind": "resourcepacks",
+    "description": "Makes leader zombies have visual distinction",
+    "icon": "files/resourcepacks/distinct-leader-zombies/pack.png",
+    "archive": "files/resourcepacks/distinct-leader-zombies/distinct-leader-zombies.zip",
+    "bytes": 15506
+  },
+  {
+    "name": "Fancy Sunflowers",
+    "kind": "resourcepacks",
+    "description": "Retextures the heads of Sunflowers to bloom more",
+    "icon": "files/resourcepacks/fancy-sunflowers/pack.png",
+    "archive": "files/resourcepacks/fancy-sunflowers/fancy-sunflowers.zip",
+    "bytes": 6625
+  },
+  {
+    "name": "Full Grass Sides",
+    "kind": "resourcepacks",
+    "description": "Completely covers the sides of Grass Blocks",
+    "icon": "files/resourcepacks/full-grass-sides/pack.png",
+    "archive": "files/resourcepacks/full-grass-sides/full-grass-sides.zip",
+    "bytes": 62189
+  },
+  {
+    "name": "Full Snowy Grass Sides",
+    "kind": "resourcepacks",
+    "description": "Completely covers the sides of Snowy Grass",
+    "icon": "files/resourcepacks/full-snowy-grass-sides/pack.png",
+    "archive": "files/resourcepacks/full-snowy-grass-sides/full-snowy-grass-sides.zip",
+    "bytes": 36429
+  },
+  {
+    "name": "Fullbright",
+    "kind": "resourcepacks",
+    "description": "Fullbright",
+    "icon": "files/resourcepacks/fullbright/pack.png",
+    "archive": "files/resourcepacks/fullbright/fullbright.zip",
+    "bytes": 1256
+  },
+  {
+    "name": "Golden Savanna",
+    "kind": "resourcepacks",
+    "description": "Recolors savanna biomes to have golden grass",
+    "icon": "files/resourcepacks/golden-savanna/pack.png",
+    "archive": "files/resourcepacks/golden-savanna/golden-savanna.zip",
+    "bytes": 15143
+  },
+  {
+    "name": "Hunger Bar Melon",
+    "kind": "resourcepacks",
+    "description": "Hunger bar retexture",
+    "icon": "files/resourcepacks/hunger-bar-melon/pack.png",
+    "archive": "files/resourcepacks/hunger-bar-melon/hunger-bar-melon.zip",
+    "bytes": 5714
+  },
+  {
+    "name": "Hunger Bar Salmon",
+    "kind": "resourcepacks",
+    "description": "Hunger bar retexture",
+    "icon": "files/resourcepacks/hunger-bar-salmon/pack.png",
+    "archive": "files/resourcepacks/hunger-bar-salmon/hunger-bar-salmon.zip",
+    "bytes": 4550
+  },
+  {
+    "name": "Item Frame Quill",
+    "kind": "resourcepacks",
+    "description": "Adds a texture for the item frame quill",
+    "icon": "files/resourcepacks/item-frame-quill/pack.png",
+    "archive": "files/resourcepacks/item-frame-quill/item-frame-quill.zip",
+    "bytes": 2402
+  },
+  {
+    "name": "More Zombie Variants",
+    "kind": "resourcepacks",
+    "description": "More zombie variants (Requires EMF)",
+    "icon": "files/resourcepacks/more-zombie-variants/pack.png",
+    "archive": "files/resourcepacks/more-zombie-variants/more-zombie-variants.zip",
+    "bytes": 724989
+  },
+  {
+    "name": "Moss Carpet Overhang",
+    "kind": "resourcepacks",
+    "description": "Adds an overhang under Moss & Pale Moss Carpets",
+    "icon": "files/resourcepacks/moss-carpet-overhang/pack.png",
+    "archive": "files/resourcepacks/moss-carpet-overhang/moss-carpet-overhang.zip",
+    "bytes": 48003
+  },
+  {
+    "name": "Plain Wolf Armor",
+    "kind": "resourcepacks",
+    "description": "Dyeing Wolf Armor covers the whole armor",
+    "icon": "files/resourcepacks/plain-wolf-armor/pack.png",
+    "archive": "files/resourcepacks/plain-wolf-armor/plain-wolf-armor.zip",
+    "bytes": 2801
+  },
+  {
+    "name": "Quieter Happy Ghasts",
+    "kind": "resourcepacks",
+    "description": "Decreases Happy Ghast sounds by 95%",
+    "icon": "files/resourcepacks/quieter-happy-ghasts/pack.png",
+    "archive": "files/resourcepacks/quieter-happy-ghasts/quieter-happy-ghasts.zip",
+    "bytes": 1311
+  },
+  {
+    "name": "Rotating Wrench",
+    "kind": "resourcepacks",
+    "description": "Adds a texture for the rotating wrench",
+    "icon": "files/resourcepacks/rotating-wrench/pack.png",
+    "archive": "files/resourcepacks/rotating-wrench/rotating-wrench.zip",
+    "bytes": 2199
+  },
+  {
+    "name": "Shorter Short Grass",
+    "kind": "resourcepacks",
+    "description": "Makes Short Grass slightly shorter",
+    "icon": "files/resourcepacks/shorter-short-grass/pack.png",
+    "archive": "files/resourcepacks/shorter-short-grass/shorter-short-grass.zip",
+    "bytes": 3270
+  },
+  {
+    "name": "Softer Wool",
+    "kind": "resourcepacks",
+    "description": "Lowers the contrast and smoothens all wool blocks",
+    "icon": "files/resourcepacks/softer-wool/pack.png",
+    "archive": "files/resourcepacks/softer-wool/softer-wool.zip",
+    "bytes": 78159
+  },
+  {
+    "name": "Splash Bottle o' Enchanting",
+    "kind": "resourcepacks",
+    "description": "Bottle o' Enchanting consistency fix",
+    "icon": "files/resourcepacks/splash-bottle-o-enchanting/pack.png",
+    "archive": "files/resourcepacks/splash-bottle-o-enchanting/splash-bottle-o-enchanting.zip",
+    "bytes": 8904
+  },
+  {
+    "name": "Suspicious Sand & Gravel",
+    "kind": "resourcepacks",
+    "description": "Places a border around Suspicious Sand & Gravel",
+    "icon": "files/resourcepacks/suspicious-sand-gravel/pack.png",
+    "archive": "files/resourcepacks/suspicious-sand-gravel/suspicious-sand-gravel.zip",
+    "bytes": 58560
+  },
+  {
+    "name": "Tool Trims",
+    "kind": "resourcepacks",
+    "description": "Adds trim textures for tools and weapons",
+    "icon": "files/resourcepacks/tool-trims/pack.png",
+    "archive": "files/resourcepacks/tool-trims/tool-trims.zip",
+    "bytes": 4420130
+  },
+  {
+    "name": "Unique Axolotl Buckets",
+    "kind": "resourcepacks",
+    "description": "Unique axolotl buckets for each variant",
+    "icon": "files/resourcepacks/unique-axolotl-buckets/pack.png",
+    "archive": "files/resourcepacks/unique-axolotl-buckets/unique-axolotl-buckets.zip",
+    "bytes": 6140
+  },
+  {
+    "name": "Unobtrusive Scaffolding",
+    "kind": "resourcepacks",
+    "description": "Creates a hole in the top of scaffolding",
+    "icon": "files/resourcepacks/unobtrusive-scaffolding/pack.png",
+    "archive": "files/resourcepacks/unobtrusive-scaffolding/unobtrusive-scaffolding.zip",
+    "bytes": 42592
+  },
+  {
+    "name": "Variated Villagers",
+    "kind": "resourcepacks",
+    "description": "Adds varying skin tones to Villagers depending on their biome",
+    "icon": "files/resourcepacks/variated-villagers/pack.png",
+    "archive": "files/resourcepacks/variated-villagers/variated-villagers.zip",
+    "bytes": 32696
+  },
+  {
+    "name": "Visual Sapling Growth",
+    "kind": "resourcepacks",
+    "description": "Visualizes sapling growth stages",
+    "icon": "files/resourcepacks/visual-sapling-growth/pack.png",
+    "archive": "files/resourcepacks/visual-sapling-growth/visual-sapling-growth.zip",
+    "bytes": 19212
+  },
+  {
+    "name": "Wavy Leaves",
+    "kind": "resourcepacks",
+    "description": "Makes Leaves wave in the wind",
+    "icon": "files/resourcepacks/wavy-leaves/pack.png",
+    "archive": "files/resourcepacks/wavy-leaves/wavy-leaves.zip",
+    "bytes": 76858
+  }
+]
